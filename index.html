@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>RecipeJS - Functional Version</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <h1>🍽 RecipeJS</h1>
+
+  <!-- FILTER BUTTONS -->
+  <div class="controls">
+    <h2>Filter By:</h2>
+    <button onclick="setFilter('ALL')">All Recipes</button>
+    <button onclick="setFilter('EASY')">Easy Recipes</button>
+    <button onclick="setFilter('MEDIUM')">Medium Recipes</button>
+    <button onclick="setFilter('HARD')">Hard Recipes</button>
+    <button onclick="setFilter('QUICK')">Quick Recipes (Under 30 min)</button>
+  </div>
+
+  <!-- SORT BUTTONS -->
+  <div class="controls">
+    <h2>Sort By:</h2>
+    <button onclick="setSort('NAME')">Name (A–Z)</button>
+    <button onclick="setSort('TIME')">Time (Fastest First)</button>
+  </div>
+
+  <!-- RECIPE DISPLAY -->
+  <div id="recipe-list" class="recipe-list"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
